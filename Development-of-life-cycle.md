@@ -10,7 +10,7 @@ ik begon als eerst te onderzoeken wat zijn nou ui events en hoe ik dat kan toepa
 1 <img width="300" alt="Schermafbeelding 2023-02-01 om 23 16 28" src="https://user-images.githubusercontent.com/112856019/216176066-8b4c38a3-4f3b-4855-bfff-f577c0233527.png">
 <img width="300" alt="Schermafbeelding 2023-02-02 om 14 40 23" src="https://user-images.githubusercontent.com/112856019/216340381-a2e6d4ad-75ac-401c-83e5-a5dffe794f88.png">
 
-```
+```js
 let frontend = document.querySelector('a:nth-of-type(1)')
 frontend.addEventListener('click', rotationHandler)
 frontend.addEventListener('animationend', rotationHandler)
