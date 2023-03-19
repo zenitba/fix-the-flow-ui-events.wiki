@@ -1,6 +1,7 @@
 ### Analyseren 🔎
->Doel opdracht: `Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van js`
-ik begon als eerst te onderzoeken wat zijn nou ui events en hoe ik dat kan toepassen in de opdracht.
+>Doel opdracht: Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van js
+
+Ik begon als eerst te onderzoeken wat zijn nou ui events en hoe ik dat kan toepassen in de opdracht.
 
 ### Ontwerpen📝
 <img width="390" alt="Schermafbeelding 2023-02-01 om 23 27 54" src="https://user-images.githubusercontent.com/112856019/216178141-e7dc17ca-dada-4caf-826d-f2893f6fa441.png">
@@ -8,8 +9,8 @@ ik begon als eerst te onderzoeken wat zijn nou ui events en hoe ik dat kan toepa
 <img width="400" alt="Schermafbeelding 2023-02-01 om 23 27 26" src="https://user-images.githubusercontent.com/112856019/216178067-63b7579c-7a58-422b-be43-42e637bdbcd2.png">
 
 ### Bouwen 🛠️
+
 **Hoe werken de UI buttons.**
-Hoe werkt de buttons (code):
 
 Elk button bevat een animation-name en een animation-duration. Met animation-name, geef je de animation een naam en met een animation-duration geef je aan hoe lang het animation moet duren.
 
