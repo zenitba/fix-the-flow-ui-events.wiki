@@ -1,23 +1,26 @@
 ### Analyseren 🔎
+>Doel opdracht: `Een oefening in ui-events waarin je experimenteert met muis, keyboard, touch én apparaat interactie en de afhandeling daarvan doormiddel van js`
 ik begon als eerst te onderzoeken wat zijn nou ui events en hoe ik dat kan toepassen in de opdracht.
+
 ### Ontwerpen📝
 <img width="390" alt="Schermafbeelding 2023-02-01 om 23 27 54" src="https://user-images.githubusercontent.com/112856019/216178141-e7dc17ca-dada-4caf-826d-f2893f6fa441.png">
 
 <img width="400" alt="Schermafbeelding 2023-02-01 om 23 27 26" src="https://user-images.githubusercontent.com/112856019/216178067-63b7579c-7a58-422b-be43-42e637bdbcd2.png">
 
 ### Bouwen 🛠️
+**Hoe werken de UI buttons.**
+Hoe werkt de buttons (code):
+
+Elk button bevat een animation-name en een animation-duration. Met animation-name, geef je de animation een naam en met een animation-duration geef je aan hoe lang het animation moet duren.
+
+Om de animation te kunnen maken (laten werken) moet je een @keyframe gebruiken. Elk button bevat dus een @keyframe. Het verschild per button welke waarde (elementen) erin de @keyframes moet. Bekijk de code, om achter te komen welke waarde elk button heeft bij de @keyframes.
+
+Ik heb JavaScript gebruikt om de buttons klikbaar te maken. Ik heb eerst een button opgeroepen (html document) dat doe je met een .querySelector (Let). Daarna een addEventListener aangemaakt, daar geef je aan wat het moet doen, dus klikken. Op het laatst voeg je een functie toe (classList.) daar geef je precies aan hoe het moet gebeuren.
+
 
 1 <img width="300" alt="Schermafbeelding 2023-02-01 om 23 16 28" src="https://user-images.githubusercontent.com/112856019/216176066-8b4c38a3-4f3b-4855-bfff-f577c0233527.png">
 <img width="300" alt="Schermafbeelding 2023-02-02 om 14 40 23" src="https://user-images.githubusercontent.com/112856019/216340381-a2e6d4ad-75ac-401c-83e5-a5dffe794f88.png">
 
-```js
-let frontend = document.querySelector('a:nth-of-type(1)')
-frontend.addEventListener('click', rotationHandler)
-frontend.addEventListener('animationend', rotationHandler)
-function rotationHandler() {
-  frontend.classList.toggle('rotate')
-}
-```
 
 Deze interactie heb ik gemaakt met een frontend.addEventListener('click', rotationHandler).
 
